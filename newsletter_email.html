@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Sep7Ro - De ce ar trebui copilul tău să înceapă șahul la 4-6 ani</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px 0;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #2C5AA0 0%, #1a3a6b 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 5px solid #F39C12;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .header-subtitle {
+            font-size: 14px;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(44, 90, 160, 0.08) 0%, rgba(243, 156, 18, 0.08) 100%);
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .hero h1 {
+            font-size: 26px;
+            color: #2C5AA0;
+            margin-bottom: 15px;
+            line-height: 1.3;
+            font-weight: 700;
+        }
+
+        .hero-emoji {
+            font-size: 50px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .hero-intro {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Content Section */
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            color: #2C5AA0;
+            margin-bottom: 20px;
+            font-weight: 700;
+            border-bottom: 2px solid #F39C12;
+            padding-bottom: 10px;
+        }
+
+        .benefits {
+            margin-bottom: 30px;
+        }
+
+        .benefit-item {
+            background: #f9f9f9;
+            padding: 15px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            border-left: 4px solid #F39C12;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .benefit-item strong {
+            color: #2C5AA0;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(44, 90, 160, 0.1) 0%, rgba(243, 156, 18, 0.1) 100%);
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 4px solid #2C5AA0;
+            margin: 25px 0;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        .highlight-box strong {
+            color: #2C5AA0;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #2C5AA0 0%, #27AE60 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin: 30px;
+            border-radius: 8px;
+        }
+
+        .cta-section h2 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .cta-section p {
+            font-size: 14px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #F39C12;
+            color: #1a1a1a;
+            padding: 14px 35px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            border: 2px solid #F39C12;
+        }
+
+        .cta-button:hover {
+            background: #e67e22;
+            border-color: #e67e22;
+        }
+
+        /* Article Preview */
+        .article-preview {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 6px;
+            margin: 25px 0;
+            border: 1px solid #e0e0e0;
+        }
+
+        .article-preview h3 {
+            font-size: 16px;
+            color: #2C5AA0;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .article-preview p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .read-more-link {
+            color: #2C5AA0;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .read-more-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Social Proof */
+        .social-proof {
+            background: #f0f5fa;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 25px 0;
+            text-align: center;
+            border: 1px solid #2C5AA0;
+        }
+
+        .social-proof-item {
+            font-size: 13px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .social-proof-item strong {
+            color: #2C5AA0;
+            font-size: 16px;
+            display: block;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a1a1a;
+            color: #999;
+            padding: 30px;
+            text-align: center;
+            font-size: 12px;
+            border-top: 3px solid #F39C12;
+        }
+
+        .footer-links {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: #F39C12;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-note {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #333;
+            font-size: 11px;
+            color: #666;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .email-container {
+                border-radius: 0;
+            }
+
+            .header {
+                padding: 20px 15px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            .hero h1 {
+                font-size: 22px;
+            }
+
+            .content, .cta-section {
+                padding: 20px 15px;
+            }
+
+            .cta-button {
+                display: block;
+                width: 100%;
+                padding: 12px 20px;
+            }
+
+            .benefit-item {
+                padding: 12px;
+                font-size: 13px;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .email-container {
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">🏆 Sep7Ro</div>
+            <div class="header-subtitle">Școala de șah online pentru copii | Newsletter oficial</div>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <span class="hero-emoji">♟️</span>
+            <h1>De ce ar trebui copilul tău să înceapă șahul la 4–6 ani?</h1>
+            <p class="hero-intro">Descoperă beneficiile complete ale șahului pentru dezvoltarea copilului tău. Articol expert, cu sfaturi practice și FAQ.</p>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Introduction -->
+            <p style="font-size: 14px; color: #666; line-height: 1.7; margin-bottom: 20px;">
+                Salut părinților,
+            </p>
+
+            <p style="font-size: 14px; color: #666; line-height: 1.7; margin-bottom: 20px;">
+                La vârsta de 4-6 ani, copilul tău nu are nevoie de strategii complicate. Are nevoie de activități care îl ajută să fie <strong>prezent</strong>, să <strong>observe</strong> și să se <strong>bucure</strong>.
+            </p>
+
+            <p style="font-size: 14px; color: #666; line-height: 1.7; margin-bottom: 25px;">
+                Șahul face exact asta — și cu mult mai mult. Am creat un articol complet despre beneficiile șahului la această vârstă critică.
+            </p>
+
+            <!-- Benefits Section -->
+            <div class="section-title">✅ Ce primește copilul tău?</div>
+
+            <div class="benefits">
+                <div class="benefit-item">
+                    <strong>🧠 Concentrare & Atenție</strong>
+                    45-60 minute de focus pe o singură activitate. Asta e imens la vârsta asta.
+                </div>
+
+                <div class="benefit-item">
+                    <strong>🤔 Gândire logică</strong>
+                    Copilul învață cauzalitate: "Dacă mut piesa asta, ce se va întâmpla?"
+                </div>
+
+                <div class="benefit-item">
+                    <strong>👀 Observație detaliată</strong>
+                    Fiecare pătrat contează. Dezvoltă spatial awareness și atenție la detalii.
+                </div>
+
+                <div class="benefit-item">
+                    <strong>⏳ Răbdare & Impulse Control</strong>
+                    Trebuie să aștepte rândul și să gândească înainte să miște.
+                </div>
+
+                <div class="benefit-item">
+                    <strong>🤝 Abilități sociale</strong>
+                    Joacă cu alții, învață să accepte victoria și înfrângerea cu demnitate.
+                </div>
+
+                <div class="benefit-item">
+                    <strong>💪 Încredere în sine</strong>
+                    Fiecare mișcare corectă e o victorie mică. Acumularea lor = autoestim real.
+                </div>
+            </div>
+
+            <!-- Highlight Box -->
+            <div class="highlight-box">
+                <strong>Fapt important:</strong> Copiii care învață șah timpuriu dezvoltă capacități de raționament logic care se reflectă în matematică și rezolvarea problemelor la o vârstă mai avansată.
+            </div>
+
+            <!-- Article Preview -->
+            <div class="article-preview">
+                <h3>📄 Articolul complet include:</h3>
+                <p>
+                    ✓ Dezvoltare cognitivă & neuroplasticitate<br>
+                    ✓ 5 beneficii concrete cu explicații<br>
+                    ✓ Diferența dintre șah acasă vs. lecții online<br>
+                    ✓ 4 pași practice pentru a-ți învăța copilul<br>
+                    ✓ FAQ: Răspunsuri la 6 întrebări frecvente<br>
+                    ✓ Bio expert: Mr. Septi (15+ ani experiență)
+                </p>
+                <a href="https://sep7ro.com/blog/de-ce-shah-alegere-buna-4-6-ani/" class="read-more-link">
+                    👉 Citește articolul complet →
+                </a>
+            </div>
+
+            <!-- Social Proof -->
+            <div class="social-proof">
+                <div class="social-proof-item">
+                    <strong>1,400+</strong>
+                    Copii antrenați
+                </div>
+                <div class="social-proof-item">
+                    <strong>15+ ani</strong>
+                    Experiență în predare
+                </div>
+                <div class="social-proof-item">
+                    <strong>100%</strong>
+                    Satisfacție părinți
+                </div>
+            </div>
+
+            <!-- Key Quote -->
+            <div class="highlight-box" style="background: linear-gradient(135deg, rgba(39, 174, 96, 0.1) 0%, rgba(243, 156, 18, 0.1) 100%); border-left-color: #27AE60;">
+                <strong>Mr. Septi:</strong> "Într-o lecție de șah, copilul nu doar privește. Participă, răspunde, gândește și învață activ. Fiecare lecție e concepută pentru a progresa la viteză potrivită pentru vârsta lor."
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <h2>Gata să oferi avantajul asta copilului tău?</h2>
+            <p>Rezervă o lecție de demonstrație gratuită. Fără angajament. Doar copilul, antrenorul și șahul.</p>
+            <a href="https://sep7ro.com/calender/" class="cta-button">Rezervă lecție demo ➜</a>
+        </div>
+
+        <!-- Additional Info -->
+        <div class="content" style="padding-top: 20px;">
+            <p style="font-size: 13px; color: #999; text-align: center; margin-bottom: 15px;">
+                <strong style="color: #333;">Ai întrebări?</strong><br>
+                Răspundem la mesaje în 24 de ore. Contactează-ne pe orice platformă.
+            </p>
+
+            <div style="background: #f0f5fa; padding: 15px; border-radius: 6px; text-align: center; margin: 15px 0;">
+                <p style="font-size: 12px; color: #2C5AA0; margin-bottom: 10px;">
+                    <strong>Urmare în următoarele newsletter-uri:</strong>
+                </p>
+                <p style="font-size: 12px; color: #666;">
+                    🎯 Cum alegem antrenor potrivit pentru copilul tău<br>
+                    🎯 Programe de antrenament: 1 vs 2 lecții pe săptămână<br>
+                    🎯 Istorii de succes: transformări reale de la părinții noștri
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-links">
+                <a href="https://sep7ro.com/">🏠 Website</a>
+                <a href="https://sep7ro.com/blog/">📝 Blog</a>
+                <a href="https://sep7ro.com/calender/">📅 Rezervă</a>
+            </div>
+
+            <p style="margin: 15px 0; font-size: 13px;">
+                📧 newsletter@sep7ro.com<br>
+                🌐 https://sep7ro.com
+            </p>
+
+            <div class="footer-note">
+                <p>Ești pe lista noastră de newsletter pentru că ai interes în dezvoltarea educațională a copiilor.</p>
+                <p style="margin-top: 10px;">
+                    <a href="#" style="color: #F39C12; text-decoration: none;">Dezabonare</a> | 
+                    <a href="#" style="color: #F39C12; text-decoration: none;">Preferințe</a>
+                </p>
+                <p style="margin-top: 10px;">
+                    © 2026 Sep7Ro. Toate drepturile rezervate.
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
